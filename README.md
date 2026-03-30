@@ -138,6 +138,3 @@ This repository accompanies the paper:
 **Beyond Message Passing: A Semantic View of Agent Communication Protocols**
 
 It serves as the GitHub companion page for the project website, paper, and figures.
-
-```
-```
