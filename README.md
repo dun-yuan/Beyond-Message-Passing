@@ -1,6 +1,9 @@
 # Beyond Message Passing: A Semantic View of Agent Communication Protocols
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2604.02369"><strong>Paper arXiv</strong></a>
+</p>
+<p align="center">
   <a href="https://protocol.yuan-dun.com/"><strong>Project Website</strong></a>
 </p>
 
